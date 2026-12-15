@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-12-15",
+  "featured": [
+    {
+      "id": "variable-weather",
+      "repo": "Adstar123/VarIable-Weather-Everywhere",
+      "name": "VarIable Weather Everywhere",
+      "author": "Adstar123",
+      "badge": "DESTAQUE OFICIAL",
+      "category": "gameplay",
+      "hotkey": "Automático em mods\\ (VarIableWeather.ini)",
+      "description": "Clima dinâmico e muito mais variado em toda Leonida: frentes frias, tempestades chegando gradualmente e transições inteligentes que respeitam missões.",
+      "image": "assets/mod-variable-weather.jpg",
+      "detect_file": "VarIableWeather.dll"
+    }
+  ]
+}
