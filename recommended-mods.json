@@ -2,6 +2,18 @@
   "updated_at": "2026-12-15",
   "featured": [
     {
+      "id": "tekila-map-vi",
+      "repo": "ianjos1993/TekilaMapVI",
+      "name": "Tekila Map VI",
+      "author": "Andyz0x (UnBK)",
+      "badge": "DESTAQUE OFICIAL TEKILA",
+      "category": "visual",
+      "hotkey": "Home (Abrir/fechar mapa) · Requer VODKA + ScriptHook VI",
+      "description": "Mapa interativo completo de Leonida dentro do GTA VI: mais de 8.800 pontos em 55 categorias em PT-BR, busca, filtros, fichas, marcações no mapa, seta do jogador e sincronização automática de coletáveis com o save carregado.",
+      "image": "",
+      "detect_file": "tekila_map.asi"
+    },
+    {
       "id": "variable-weather",
       "repo": "Adstar123/VarIable-Weather-Everywhere",
       "name": "VarIable Weather Everywhere",
