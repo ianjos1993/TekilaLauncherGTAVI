@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-20",
   "featured": [
     {
       "id": "tekila-map-vi",
@@ -25,6 +25,19 @@
       "description": "Clima dinâmico e muito mais variado em toda Leonida: frentes frias, tempestades chegando gradualmente e transições inteligentes que respeitam missões.",
       "image": "assets/mod-variable-weather.jpg",
       "detect_file": "VarIableWeather.dll"
+    },
+    {
+      "id": "native-quit",
+      "repo": "0xAuro/NativeQuit",
+      "name": "NativeQuit",
+      "author": "0xAuro",
+      "badge": "DESTAQUE OFICIAL",
+      "category": "qol",
+      "hotkey": "Menu de Pausa -> Sair do Jogo · Requer VISE v0.9.1+",
+      "description": "Adiciona a opção Sair do Jogo com janela de confirmação no estilo nativo diretamente ao Menu de Pausa, em qualquer port compatível (VODKA, LARP e outros hosts VISE), com suporte a controle, mouse, teclado e tradução em PT-BR.",
+      "image": "https://raw.githubusercontent.com/0xAuro/NativeQuit/main/docs/portwatch/icon.png",
+      "detect_file": "NativeQuit.asi",
+      "install_dir": "bin/plugins"
     }
   ]
 }
