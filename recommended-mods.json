@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-23",
   "featured": [
     {
       "id": "tekila-map-vi",
@@ -38,6 +38,18 @@
       "image": "https://raw.githubusercontent.com/0xAuro/NativeQuit/main/docs/portwatch/icon.png",
       "detect_file": "NativeQuit.asi",
       "install_dir": "bin/plugins"
+    },
+    {
+      "id": "leonida-outfitters",
+      "repo": "SirReborn/leonida-outfitters",
+      "name": "Leonida Outfitters",
+      "author": "SirReborn",
+      "badge": "DESTAQUE OFICIAL",
+      "category": "gameplay",
+      "hotkey": "Menu de Pausa -> Wardrobe Studio ou Lojas (Immersive) · Requer VISE v0.9.1+ ou ViceHook (instale via Install.bat)",
+      "description": "Antigo Wardrobe Studio: mais de 24.000 peças de roupas de NPCs, 2.300 visuais completos, Salão (+2.100 cabelos, maquiagem, unhas, piercings) e Estúdio de Tatuagem (+1.500 tattoos) para Jason e Lucia. Escolha entre Wardrobe Studio (grátis no menu de pausa) ou Immersive (comprar em lojas e achar 500 visuais pelo mapa) executando o Install.bat do pacote.",
+      "image": "https://raw.githubusercontent.com/SirReborn/leonida-outfitters/main/docs/images/readme/banner.jpg",
+      "detect_file": "WardrobeStudio.asi"
     }
   ]
 }
